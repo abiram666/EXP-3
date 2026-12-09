@@ -59,7 +59,7 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 </body>
 </html>
 ```
----
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -102,8 +102,8 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 
     </body>
     </html>
----
----
+```
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -144,7 +144,7 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 
     </body>
     </html>
----
+```
 
 
 >>>>>>> 6bf836f (Abiram)
