@@ -103,6 +103,48 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
     </body>
     </html>
 ---
+---
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Student</title>
+</head>
+<body>
+
+    <h1>Update Student</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        Name:
+        <input type="text" name="name"
+               value="{{ student.name }}" required>
+        <br><br>
+
+        Age:
+        <input type="number" name="age"
+               value="{{ student.age }}" required>
+        <br><br>
+
+        Email:
+        <input type="email" name="email"
+               value="{{ student.email }}" required>
+        <br><br>
+
+        Course:
+        <input type="text" name="course"
+               value="{{ student.course }}" required>
+        <br><br>
+
+        <button type="submit">Update Student</button>
+    </form>
+
+    <br>
+    <a href="/">Back</a>
+
+    </body>
+    </html>
+---
 
 
 >>>>>>> 6bf836f (Abiram)
